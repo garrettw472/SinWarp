@@ -2,7 +2,7 @@
 
 **Eight-voice bass synthesizer for standalone MPC Gen2** · ARM64 · VST2 instrument · MIT
 
-Start with a sine wave. Bend, sync, fold or frequency-modulate it, then push it through four stages of compression, saturation, clipping and filtering. Use **Sub Thru** to bring the fundamental back under a heavily filtered patch.
+A synthesizer designed for sine wave compression. Start with a pure sine wave and add up to 4 stages of saturation, compression, filtering and limiting to make evolving and interesting basses and sound designs. A popular sound design technique in drum and bass, dubstep and industrial genres- sine wave compression involves distorting, modulating and compressing a basic sign wave repeatedly to create interesting, unexpected and morphing sounds. Typically done with inserts- this synth conveniently puts all the tools for sine wave compression in one place.
 
 ![Main page with Sub Thru and four stage rows](assets/main.png)
 

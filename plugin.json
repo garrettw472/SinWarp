@@ -1,0 +1,13 @@
+{
+  "name": "SinWarp",
+  "manufacturer": "SinWarp",
+  "version": "0.7.36",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "SnWp",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file64": "VST/sinwarp-arm64.so",
+  "description": "Eight-voice sine synthesizer with four serial processing stages for MPC Key 37 Gen 2."
+}
